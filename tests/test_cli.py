@@ -118,3 +118,17 @@ def test_spikes_errores_de_uso(examples) -> None:  # type: ignore[no-untyped-def
     log = str(examples / "access.log")
     assert runner.invoke(app, ["spikes", log, "-b", "1x"]).exit_code == 2
     assert runner.invoke(app, ["spikes", log, "--signal", "cpu"]).exit_code == 2
+
+
+def test_report_por_extension(examples, tmp_path) -> None:  # type: ignore[no-untyped-def]
+    for ext in ("html", "md", "json"):
+        out = tmp_path / f"r.{ext}"
+        result = runner.invoke(app, ["report", str(examples / "access.log"), "-o", str(out)])
+        assert result.exit_code == 0, result.output
+        assert out.stat().st_size > 500
+
+
+def test_report_errores_de_uso(examples, tmp_path) -> None:  # type: ignore[no-untyped-def]
+    log = str(examples / "access.log")
+    assert runner.invoke(app, ["report", log, "-o", str(tmp_path / "r.pdf")]).exit_code == 2
+    assert runner.invoke(app, ["report", log, "-b", "x"]).exit_code == 2

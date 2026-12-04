@@ -7,6 +7,7 @@ import json
 import sys
 from collections.abc import Iterator
 from dataclasses import asdict
+from pathlib import Path
 from typing import Annotated
 
 import typer
@@ -18,6 +19,7 @@ from .filters import Filters
 from .models import Record
 from .parsers import FORMATS, ParseStats, read_records
 from .render import render_spikes, render_summary, render_top
+from .report import REPORT_FORMATS, build_report, render_report
 from .stats import summarize
 from .timeparse import parse_moment
 from .top import GROUP_KEYS, METRICS, top_groups
@@ -28,6 +30,7 @@ app = typer.Typer(
     no_args_is_help=True,
     rich_markup_mode="rich",
     add_completion=False,
+    pretty_exceptions_show_locals=False,
 )
 console = Console()
 err_console = Console(stderr=True)
@@ -373,3 +376,45 @@ def spikes(
         render_spikes(console, series, incidents, signal, bucket)
     if fail_on_spike and incidents:
         raise typer.Exit(1)
+
+
+@app.command()
+def report(
+    file: FileArg,
+    output: Annotated[
+        Path,
+        typer.Option(
+            "--output", "-o", help="Archivo de salida: .html, .md o .json (según la extensión)."
+        ),
+    ] = Path("reporte.html"),
+    bucket: Annotated[str, typer.Option("--bucket", "-b", help="Intervalo de la gráfica.")] = "1m",
+    top: Annotated[int, typer.Option("--top", "-n", min=1, help="Filas por tabla.")] = 10,
+    fmt: FormatOpt = "auto",
+    mapping: MapOpt = None,
+    since: SinceOpt = None,
+    until: UntilOpt = None,
+    status: StatusOpt = None,
+    level: LevelOpt = None,
+    path: PathOpt = None,
+    ip: IpOpt = None,
+    method: MethodOpt = None,
+    grep: GrepOpt = None,
+    ignore_case: IgnoreCaseOpt = False,
+) -> None:
+    """Genera un reporte autocontenido (HTML, Markdown o JSON) para compartir."""
+    kind = output.suffix.lower().lstrip(".")
+    kind = {"htm": "html", "markdown": "md"}.get(kind, kind)
+    if kind not in REPORT_FORMATS:
+        raise fail(f"Extensión no soportada {output.suffix!r}. Usa .html, .md o .json.")
+    try:
+        step = parse_bucket(bucket)
+    except ValueError as exc:
+        raise fail(str(exc)) from None
+    filters = build_filters(since, until, status, level, path, ip, method, grep, ignore_case)
+    detected, records, _ = load(file, fmt, mapping, filters)
+    data = build_report(records, Path(file).name if file != "-" else "stdin", detected, step, top)
+    output.write_text(render_report(data, kind), encoding="utf-8")
+    console.print(
+        f"[green]✓[/] Reporte guardado en [bold]{output}[/] "
+        f"({data.summary.total:,} registros, {len(data.incidents)} incidente(s))."
+    )
