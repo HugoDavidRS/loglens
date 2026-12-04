@@ -10,6 +10,7 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
+from .anomaly import Bucket, Incident
 from .parsers import ParseStats
 from .stats import Summary
 from .top import Group as TopGroup
@@ -205,4 +206,74 @@ def render_top(console: Console, groups: list[TopGroup], by: str, metric: str) -
         if has_latency:
             row += [_ms(g.latency(50)), _ms(g.latency(95)), _ms(g.latency(99))]
         table.add_row(*row)
+    console.print(table)
+
+
+def _signal_value(value: float, signal: str) -> str:
+    return f"{value:,.0f} ms" if signal == "latency" else f"{value:,.0f}"
+
+
+def render_spikes(
+    console: Console, buckets: list[Bucket], incidents: list[Incident], signal: str, bucket: str
+) -> None:
+    names = {"errors": "errores", "requests": "peticiones", "latency": "latencia p95"}
+    if not buckets:
+        console.print("[yellow]No hay registros con fecha para analizar.[/]")
+        return
+    values = [b.value(signal) or 0.0 for b in buckets]
+    hot = {i for i, b in enumerate(buckets) for inc in incidents if inc.start <= b.start < inc.end}
+    width = min(len(values), 100)
+    step = len(values) / width
+    line = Text()
+    top_value = max(values) or 1
+    for col in range(width):
+        idx = range(int(col * step), max(int((col + 1) * step), int(col * step) + 1))
+        v = max(values[i] for i in idx)
+        char = BLOCKS[round(v / top_value * (len(BLOCKS) - 1))]
+        line.append(char, style="bold red" if any(i in hot for i in idx) else "cyan")
+    console.print(
+        Panel(
+            Group(
+                Text.assemble(
+                    (f"{names[signal].capitalize()} por intervalo de {bucket} ", "bold"),
+                    (f"{buckets[0].start:%H:%M} → {buckets[-1].start:%H:%M}", "dim"),
+                ),
+                line,
+            ),
+            title="[bold]loglens · picos[/]",
+            border_style="red" if incidents else "green",
+        )
+    )
+    if not incidents:
+        console.print("[green]Sin picos: todo dentro de lo normal.[/]")
+        return
+    table = Table(
+        box=box.ROUNDED,
+        header_style="bold red",
+        title_justify="left",
+        title=f"{len(incidents)} incidente(s) detectado(s)",
+        title_style="bold",
+    )
+    table.add_column("#", justify="right", style="dim")
+    table.add_column("Inicio → fin")
+    table.add_column("Duración", justify="right")
+    table.add_column("Pico", justify="right")
+    table.add_column("Normal", justify="right", style="dim")
+    table.add_column("z", justify="right")
+    table.add_column("Errores", justify="right")
+    table.add_column("Causa probable", overflow="fold")
+    for n, inc in enumerate(incidents, start=1):
+        cause = ", ".join(f"{p} ({c})" for p, c in inc.top_paths[:2]) or ", ".join(
+            f"{m} ({c})" for m, c in inc.top_messages[:1]
+        )
+        table.add_row(
+            str(n),
+            f"{inc.start:%Y-%m-%d %H:%M} → {inc.end:%H:%M}",
+            human_duration(inc.duration.total_seconds()),
+            f"[bold]{_signal_value(inc.peak, signal)}[/]",
+            _signal_value(inc.baseline, signal),
+            f"{inc.score:.1f}",
+            f"{inc.errors:,}",
+            cause or "-",
+        )
     console.print(table)

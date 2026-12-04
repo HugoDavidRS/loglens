@@ -91,3 +91,30 @@ def test_filter_errores_de_uso(examples) -> None:  # type: ignore[no-untyped-def
     assert runner.invoke(app, ["filter", log, "-o", "xml"]).exit_code == 2
     assert runner.invoke(app, ["filter", log, "--since", "ayer"]).exit_code == 2
     assert runner.invoke(app, ["filter", log, "-s", "9xx"]).exit_code == 2
+
+
+def test_spikes_encuentra_el_incidente(examples) -> None:  # type: ignore[no-untyped-def]
+    result = runner.invoke(app, ["spikes", str(examples / "access.log"), "--json"])
+    [incident] = json.loads(result.output)
+    assert incident["start"] == "2026-11-30T14:20:00"
+    assert incident["end"] == "2026-11-30T14:28:00"
+    assert incident["top_paths"][0][0] == "/api/checkout"
+
+
+def test_spikes_tabla_y_fail(examples) -> None:  # type: ignore[no-untyped-def]
+    result = runner.invoke(app, ["spikes", str(examples / "app.log"), "--fail"])
+    assert result.exit_code == 1
+    assert "1 incidente(s)" in result.output
+
+
+def test_spikes_sin_incidentes(examples) -> None:  # type: ignore[no-untyped-def]
+    result = runner.invoke(
+        app, ["spikes", str(examples / "access.log"), "--until", "2026-11-30 14:00", "--fail"]
+    )
+    assert result.exit_code == 0 and "Sin picos" in result.output
+
+
+def test_spikes_errores_de_uso(examples) -> None:  # type: ignore[no-untyped-def]
+    log = str(examples / "access.log")
+    assert runner.invoke(app, ["spikes", log, "-b", "1x"]).exit_code == 2
+    assert runner.invoke(app, ["spikes", log, "--signal", "cpu"]).exit_code == 2
