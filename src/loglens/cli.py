@@ -32,7 +32,7 @@ app = typer.Typer(
     add_completion=False,
     pretty_exceptions_show_locals=False,
 )
-console = Console()
+console = Console(highlight=False)
 err_console = Console(stderr=True)
 
 FILTERS = "Filtros"
