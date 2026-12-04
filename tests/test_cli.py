@@ -25,7 +25,7 @@ def test_summary_json(examples) -> None:  # type: ignore[no-untyped-def]
     result = runner.invoke(app, ["summary", str(examples / "api.jsonl"), "--json"])
     data = json.loads(result.output)
     assert data["format"] == "jsonl" and data["total"] == 1521
-    assert data["top_error_paths"][0][0] == "/api/checkout"
+    assert data["top_error_paths"][0]["key"] == "/api/checkout"
 
 
 def test_summary_mapeo_de_columnas(write) -> None:  # type: ignore[no-untyped-def]
@@ -98,7 +98,7 @@ def test_spikes_encuentra_el_incidente(examples) -> None:  # type: ignore[no-unt
     [incident] = json.loads(result.output)
     assert incident["start"] == "2026-11-30T14:20:00"
     assert incident["end"] == "2026-11-30T14:28:00"
-    assert incident["top_paths"][0][0] == "/api/checkout"
+    assert incident["top_paths"][0]["key"] == "/api/checkout"
 
 
 def test_spikes_tabla_y_fail(examples) -> None:  # type: ignore[no-untyped-def]

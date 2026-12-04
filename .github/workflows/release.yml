@@ -1,0 +1,61 @@
+name: Release
+
+# Al publicar una etiqueta vX.Y.Z: construye el paquete, lo adjunta al release de
+# GitHub y, si existe el entorno "pypi" con Trusted Publishing, lo sube a PyPI.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verifica que la etiqueta coincide con la versión
+        run: |
+          VERSION=$(python -c "import re,pathlib;print(re.search(r'__version__ = \"(.+)\"', pathlib.Path('src/loglens/__init__.py').read_text()).group(1))")
+          test "v$VERSION" = "${GITHUB_REF_NAME}" || { echo "Etiqueta ${GITHUB_REF_NAME} != v$VERSION"; exit 1; }
+      - run: pip install build twine
+      - run: python -m build
+      - run: twine check dist/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  github-release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - name: Adjunta el paquete al release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${GITHUB_REF_NAME}" dist/* --repo "${GITHUB_REPOSITORY}" --clobber || echo "Crea primero el release de ${GITHUB_REF_NAME}"
+
+  pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    if: vars.PUBLISH_TO_PYPI == 'true'
+    environment:
+      name: pypi
+      url: https://pypi.org/p/loglens
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

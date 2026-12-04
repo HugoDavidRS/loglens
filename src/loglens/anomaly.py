@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 
 from .models import Record
-from .stats import percentile
+from .stats import pairs, percentile
 
 SIGNALS = ("errors", "requests", "latency")
 _UNITS = {"s": 1, "m": 60, "h": 3600}
@@ -93,8 +93,8 @@ class Incident:
             "score": round(self.score, 2),
             "requests": self.requests,
             "errors": self.errors,
-            "top_paths": self.top_paths,
-            "top_messages": self.top_messages,
+            "top_paths": pairs(self.top_paths),
+            "top_messages": pairs(self.top_messages),
         }
 
 

@@ -25,6 +25,11 @@ def percentile(sorted_values: list[float], q: float) -> float | None:
     return sorted_values[low] + (sorted_values[high] - sorted_values[low]) * fraction
 
 
+def pairs(items: list[tuple[str, int]]) -> list[dict[str, object]]:
+    """``[("/a", 3)]`` -> ``[{"key": "/a", "count": 3}]`` (más claro en JSON)."""
+    return [{"key": key, "count": count} for key, count in items]
+
+
 @dataclass
 class Summary:
     total: int = 0
@@ -113,11 +118,13 @@ class Summary:
             "levels": dict(self.levels.most_common()),
             "status_classes": dict(sorted(self.status_classes.items())),
             "methods": dict(self.methods.most_common()),
-            "latency_ms": self.latency_percentiles(),
+            "latency_ms": {
+                k: None if v is None else round(v, 3) for k, v in self.latency_percentiles().items()
+            },
             "bytes_sent": self.bytes_sent,
-            "top_paths": self.paths.most_common(top),
-            "top_ips": self.ips.most_common(top),
-            "top_error_paths": self.error_paths.most_common(top),
+            "top_paths": pairs(self.paths.most_common(top)),
+            "top_ips": pairs(self.ips.most_common(top)),
+            "top_error_paths": pairs(self.error_paths.most_common(top)),
         }
 
 
