@@ -2,6 +2,19 @@
 
 Todas las versiones siguen [Semantic Versioning](https://semver.org/lang/es/).
 
+## [0.4.0] - 2026-12-04
+
+### Agregado
+- Comando `loglens report`: reporte autocontenido en HTML, Markdown o JSON según la
+  extensión de `--output`. Incluye indicadores clave, gráfica SVG de peticiones y
+  errores con los incidentes sombreados, y tablas de rutas más visitadas, más lentas
+  (p95 con mínimo de 20 peticiones) y con más errores.
+- El HTML no carga recursos externos, escapa todo el contenido del log y respeta el
+  modo oscuro del sistema.
+
+### Cambiado
+- Los errores inesperados ya no imprimen variables locales en la traza.
+
 ## [0.3.0] - 2026-12-04
 
 ### Agregado
