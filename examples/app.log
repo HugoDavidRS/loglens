@@ -1,0 +1,1245 @@
+2026-11-30 13:00:13,031 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:00:44,031 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:00:44,482 INFO [tienda.pedidos] Pedido 13402 creado
+2026-11-30 13:00:49,517 INFO [tienda.pedidos] Pedido 78423 creado
+2026-11-30 13:00:53,095 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:01:05,027 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:01:05,788 INFO [tienda.pedidos] Pedido 18416 creado
+2026-11-30 13:01:15,231 INFO [tienda.pedidos] Pedido 84646 creado
+2026-11-30 13:01:28,349 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:01:55,935 INFO [tienda.pedidos] Pedido 93967 creado
+2026-11-30 13:02:05,631 INFO [tienda.pedidos] Pedido 16102 creado
+2026-11-30 13:02:13,061 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:02:15,316 INFO [tienda.pedidos] Pedido 80997 creado
+2026-11-30 13:02:17,071 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:02:26,820 INFO [tienda.pedidos] Pedido 33766 creado
+2026-11-30 13:02:27,570 INFO [tienda.pedidos] Pedido 83729 creado
+2026-11-30 13:02:37,796 INFO [tienda.pedidos] Pedido 91558 creado
+2026-11-30 13:02:52,502 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:02:56,710 INFO [tienda.pedidos] Pedido 97027 creado
+2026-11-30 13:03:09,301 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:03:21,388 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:03:31,270 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:03:46,861 INFO [tienda.pedidos] Pedido 66205 creado
+2026-11-30 13:03:57,508 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:04:04,689 INFO [tienda.pedidos] Pedido 18005 creado
+2026-11-30 13:04:08,003 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:04:11,068 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:04:11,487 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:04:11,968 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:04:16,376 INFO [tienda.pedidos] Pedido 70419 creado
+2026-11-30 13:04:18,532 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:04:24,257 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:04:31,448 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:04:49,527 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:04:57,478 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:05:06,733 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:05:09,972 INFO [tienda.pedidos] Pedido 14409 creado
+2026-11-30 13:05:16,377 INFO [tienda.pedidos] Pedido 39155 creado
+2026-11-30 13:05:22,663 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:05:24,800 INFO [tienda.pedidos] Pedido 37775 creado
+2026-11-30 13:05:54,576 INFO [tienda.pedidos] Pedido 86550 creado
+2026-11-30 13:05:59,144 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:06:03,851 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:06:05,583 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:06:18,021 INFO [tienda.pedidos] Pedido 82192 creado
+2026-11-30 13:06:26,667 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:06:36,011 INFO [tienda.pedidos] Pedido 75774 creado
+2026-11-30 13:06:46,225 INFO [tienda.pedidos] Pedido 73378 creado
+2026-11-30 13:07:06,250 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:07:07,665 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:07:13,587 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:07:32,381 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:07:33,111 INFO [tienda.pedidos] Pedido 29302 creado
+2026-11-30 13:07:55,424 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:08:02,484 INFO [tienda.pedidos] Pedido 49162 creado
+2026-11-30 13:08:04,497 INFO [tienda.pedidos] Pedido 33430 creado
+2026-11-30 13:08:31,463 INFO [tienda.pedidos] Pedido 64211 creado
+2026-11-30 13:08:41,758 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:08:43,814 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:08:47,423 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:08:51,160 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:08:51,785 INFO [tienda.pedidos] Pedido 19638 creado
+2026-11-30 13:08:59,932 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:09:00,975 INFO [tienda.pedidos] Pedido 78604 creado
+2026-11-30 13:09:08,471 INFO [tienda.pedidos] Pedido 43395 creado
+2026-11-30 13:09:28,002 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:09:29,403 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:09:32,453 INFO [tienda.pedidos] Pedido 72443 creado
+2026-11-30 13:09:34,443 INFO [tienda.pedidos] Pedido 37826 creado
+2026-11-30 13:10:03,415 INFO [tienda.pedidos] Pedido 67379 creado
+2026-11-30 13:10:12,322 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:10:25,039 INFO [tienda.pedidos] Pedido 64180 creado
+2026-11-30 13:10:49,750 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:10:52,111 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:10:52,460 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:11:03,105 INFO [tienda.pedidos] Pedido 14306 creado
+2026-11-30 13:11:03,690 INFO [tienda.pedidos] Pedido 55974 creado
+2026-11-30 13:11:05,590 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:11:12,537 INFO [tienda.pedidos] Pedido 25710 creado
+2026-11-30 13:11:18,328 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:11:21,323 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:11:33,923 INFO [tienda.pedidos] Pedido 57560 creado
+2026-11-30 13:11:36,103 INFO [tienda.pedidos] Pedido 17928 creado
+2026-11-30 13:11:53,970 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:11:58,463 INFO [tienda.pedidos] Pedido 57053 creado
+2026-11-30 13:12:21,390 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:12:37,633 INFO [tienda.pedidos] Pedido 60753 creado
+2026-11-30 13:12:44,722 INFO [tienda.pedidos] Pedido 24977 creado
+2026-11-30 13:13:22,971 INFO [tienda.pedidos] Pedido 52942 creado
+2026-11-30 13:13:27,446 INFO [tienda.pedidos] Pedido 60716 creado
+2026-11-30 13:13:32,013 INFO [tienda.pedidos] Pedido 33961 creado
+2026-11-30 13:13:32,856 INFO [tienda.pedidos] Pedido 82243 creado
+2026-11-30 13:13:42,720 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:13:50,337 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:13:50,845 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:13:59,543 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:14:30,265 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:15:13,343 INFO [tienda.pedidos] Pedido 37487 creado
+2026-11-30 13:15:17,329 INFO [tienda.pedidos] Pedido 80165 creado
+2026-11-30 13:15:17,964 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:15:20,513 INFO [tienda.pedidos] Pedido 20786 creado
+2026-11-30 13:15:21,984 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:15:26,844 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:15:30,568 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:15:41,035 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:15:52,728 INFO [tienda.pedidos] Pedido 51683 creado
+2026-11-30 13:15:59,659 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:16:10,719 INFO [tienda.pedidos] Pedido 15286 creado
+2026-11-30 13:16:16,746 INFO [tienda.pedidos] Pedido 61685 creado
+2026-11-30 13:16:18,317 INFO [tienda.pedidos] Pedido 73278 creado
+2026-11-30 13:16:28,691 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:16:29,582 INFO [tienda.pedidos] Pedido 80756 creado
+2026-11-30 13:16:30,557 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:16:50,383 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:16:52,320 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:17:03,908 INFO [tienda.pedidos] Pedido 23013 creado
+2026-11-30 13:17:20,919 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:17:21,297 INFO [tienda.pedidos] Pedido 47257 creado
+2026-11-30 13:17:23,452 INFO [tienda.pedidos] Pedido 94232 creado
+2026-11-30 13:17:32,225 INFO [tienda.pedidos] Pedido 32391 creado
+2026-11-30 13:17:35,807 INFO [tienda.pedidos] Pedido 67017 creado
+2026-11-30 13:17:38,882 INFO [tienda.pedidos] Pedido 99486 creado
+2026-11-30 13:17:42,209 INFO [tienda.pedidos] Pedido 79611 creado
+2026-11-30 13:17:49,027 INFO [tienda.pedidos] Pedido 84599 creado
+2026-11-30 13:17:55,721 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:18:10,059 INFO [tienda.pedidos] Pedido 19250 creado
+2026-11-30 13:18:27,530 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:18:35,023 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:18:50,144 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:18:50,161 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:18:56,183 INFO [tienda.pedidos] Pedido 35728 creado
+2026-11-30 13:19:14,567 INFO [tienda.pedidos] Pedido 93082 creado
+2026-11-30 13:19:20,363 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:19:26,034 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:19:27,001 INFO [tienda.pedidos] Pedido 72792 creado
+2026-11-30 13:19:27,367 INFO [tienda.pedidos] Pedido 47114 creado
+2026-11-30 13:19:33,598 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:19:42,817 INFO [tienda.pedidos] Pedido 79021 creado
+2026-11-30 13:20:11,554 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:20:11,827 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:20:26,747 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:20:30,502 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:20:38,985 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:20:43,073 INFO [tienda.pedidos] Pedido 50116 creado
+2026-11-30 13:20:54,963 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:21:42,745 INFO [tienda.pedidos] Pedido 15778 creado
+2026-11-30 13:21:50,639 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:21:51,108 INFO [tienda.pedidos] Pedido 69170 creado
+2026-11-30 13:21:51,986 INFO [tienda.pedidos] Pedido 81592 creado
+2026-11-30 13:21:52,217 INFO [tienda.pedidos] Pedido 54612 creado
+2026-11-30 13:21:54,200 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:22:01,699 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:22:05,523 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:22:06,671 INFO [tienda.pedidos] Pedido 17778 creado
+2026-11-30 13:22:08,697 INFO [tienda.pedidos] Pedido 26636 creado
+2026-11-30 13:22:09,515 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:22:23,958 INFO [tienda.pedidos] Pedido 36824 creado
+2026-11-30 13:22:25,802 INFO [tienda.pedidos] Pedido 97379 creado
+2026-11-30 13:22:31,907 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:22:39,306 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:22:41,739 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:22:51,972 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:22:52,981 INFO [tienda.pedidos] Pedido 52972 creado
+2026-11-30 13:22:55,602 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:23:05,632 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:23:14,420 INFO [tienda.pedidos] Pedido 84338 creado
+2026-11-30 13:23:21,451 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:23:48,974 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:23:49,669 INFO [tienda.pedidos] Pedido 44771 creado
+2026-11-30 13:23:52,848 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:24:06,106 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:24:11,031 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:24:12,791 INFO [tienda.pedidos] Pedido 89595 creado
+2026-11-30 13:24:14,862 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:24:22,429 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:24:40,064 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:24:46,177 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:24:53,057 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:25:03,475 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:25:05,258 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:25:15,364 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:25:18,309 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:25:29,606 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:25:51,393 INFO [tienda.pedidos] Pedido 25473 creado
+2026-11-30 13:26:05,163 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:26:10,726 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:26:17,508 INFO [tienda.pedidos] Pedido 38463 creado
+2026-11-30 13:26:27,078 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:26:31,307 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:26:31,884 INFO [tienda.pedidos] Pedido 22400 creado
+2026-11-30 13:26:33,063 INFO [tienda.pedidos] Pedido 28760 creado
+2026-11-30 13:26:34,377 INFO [tienda.pedidos] Pedido 58761 creado
+2026-11-30 13:27:10,889 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:27:11,337 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:27:14,562 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:27:25,962 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:27:32,540 INFO [tienda.pedidos] Pedido 61385 creado
+2026-11-30 13:27:32,694 INFO [tienda.pedidos] Pedido 32186 creado
+2026-11-30 13:27:40,381 INFO [tienda.pedidos] Pedido 12870 creado
+2026-11-30 13:27:40,570 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:27:41,378 INFO [tienda.pedidos] Pedido 77951 creado
+2026-11-30 13:27:55,977 INFO [tienda.pedidos] Pedido 57640 creado
+2026-11-30 13:28:07,885 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:28:36,806 INFO [tienda.pedidos] Pedido 79368 creado
+2026-11-30 13:28:44,721 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:28:52,518 INFO [tienda.pedidos] Pedido 79729 creado
+2026-11-30 13:29:09,683 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:29:11,270 INFO [tienda.pedidos] Pedido 81898 creado
+2026-11-30 13:29:31,357 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:29:31,972 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:29:46,215 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:29:52,717 INFO [tienda.pedidos] Pedido 63184 creado
+2026-11-30 13:29:53,550 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:30:00,291 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:30:00,677 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:30:38,717 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:30:42,951 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:30:43,394 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:30:53,364 INFO [tienda.pedidos] Pedido 66903 creado
+2026-11-30 13:31:06,207 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:31:13,805 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:31:16,616 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:31:17,813 INFO [tienda.pedidos] Pedido 25127 creado
+2026-11-30 13:31:39,371 INFO [tienda.pedidos] Pedido 54205 creado
+2026-11-30 13:31:51,863 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:31:53,646 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:07,269 INFO [tienda.pedidos] Pedido 49320 creado
+2026-11-30 13:32:08,067 INFO [tienda.pedidos] Pedido 14081 creado
+2026-11-30 13:32:15,258 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:15,328 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:32:19,325 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:32:22,570 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:29,462 INFO [tienda.pedidos] Pedido 24641 creado
+2026-11-30 13:32:29,667 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:32,985 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:38,505 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:32:54,406 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:33:02,604 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:33:13,339 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:33:19,779 INFO [tienda.pedidos] Pedido 88986 creado
+2026-11-30 13:33:27,566 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:33:30,004 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:33:34,087 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:33:38,206 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:33:39,289 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:33:53,985 INFO [tienda.pedidos] Pedido 50467 creado
+2026-11-30 13:33:55,119 INFO [tienda.pedidos] Pedido 46105 creado
+2026-11-30 13:33:56,754 INFO [tienda.pedidos] Pedido 35584 creado
+2026-11-30 13:34:02,222 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:34:08,764 INFO [tienda.pedidos] Pedido 69480 creado
+2026-11-30 13:34:25,607 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:34:32,905 INFO [tienda.pedidos] Pedido 18302 creado
+2026-11-30 13:34:35,395 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:34:53,221 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:34:53,557 INFO [tienda.pedidos] Pedido 64628 creado
+2026-11-30 13:34:53,750 INFO [tienda.pedidos] Pedido 23764 creado
+2026-11-30 13:35:13,838 INFO [tienda.pedidos] Pedido 88280 creado
+2026-11-30 13:35:15,893 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:35:31,829 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:35:41,133 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:35:51,317 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:35:51,423 INFO [tienda.pedidos] Pedido 33144 creado
+2026-11-30 13:35:59,409 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:36:09,173 INFO [tienda.pedidos] Pedido 18476 creado
+2026-11-30 13:36:32,385 INFO [tienda.pedidos] Pedido 56376 creado
+2026-11-30 13:36:46,168 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:36:48,829 INFO [tienda.pedidos] Pedido 88998 creado
+2026-11-30 13:36:55,723 INFO [tienda.pedidos] Pedido 26502 creado
+2026-11-30 13:37:10,848 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:37:11,496 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:37:13,366 INFO [tienda.pedidos] Pedido 80590 creado
+2026-11-30 13:37:23,896 INFO [tienda.pedidos] Pedido 51939 creado
+2026-11-30 13:37:58,840 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:38:02,743 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:38:19,313 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:38:22,962 INFO [tienda.pedidos] Pedido 56989 creado
+2026-11-30 13:38:29,223 INFO [tienda.pedidos] Pedido 41915 creado
+2026-11-30 13:38:47,315 INFO [tienda.pedidos] Pedido 37801 creado
+2026-11-30 13:38:49,749 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:38:51,932 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:38:59,227 INFO [tienda.pedidos] Pedido 47758 creado
+2026-11-30 13:39:03,020 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:39:10,299 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:39:12,400 INFO [tienda.pedidos] Pedido 30846 creado
+2026-11-30 13:39:38,563 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:39:42,946 INFO [tienda.pedidos] Pedido 79717 creado
+2026-11-30 13:40:08,731 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:40:14,632 INFO [tienda.pedidos] Pedido 61686 creado
+2026-11-30 13:40:18,527 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:40:19,772 INFO [tienda.pedidos] Pedido 42668 creado
+2026-11-30 13:40:20,613 INFO [tienda.pedidos] Pedido 49492 creado
+2026-11-30 13:40:28,612 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:40:36,648 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:40:49,216 INFO [tienda.pedidos] Pedido 68339 creado
+2026-11-30 13:41:00,625 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:41:12,034 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:41:24,436 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:41:52,566 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:42:10,719 INFO [tienda.pedidos] Pedido 49433 creado
+2026-11-30 13:42:11,482 INFO [tienda.pedidos] Pedido 10310 creado
+2026-11-30 13:42:19,512 INFO [tienda.pedidos] Pedido 53953 creado
+2026-11-30 13:42:21,927 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:42:28,930 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:42:40,447 INFO [tienda.pedidos] Pedido 12123 creado
+2026-11-30 13:42:46,628 INFO [tienda.pedidos] Pedido 69489 creado
+2026-11-30 13:42:56,090 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:43:14,585 INFO [tienda.pedidos] Pedido 46951 creado
+2026-11-30 13:43:22,737 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:43:37,110 INFO [tienda.pedidos] Pedido 45014 creado
+2026-11-30 13:43:44,313 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:43:44,841 INFO [tienda.pedidos] Pedido 81716 creado
+2026-11-30 13:43:45,815 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:43:52,319 INFO [tienda.pedidos] Pedido 48783 creado
+2026-11-30 13:43:54,545 INFO [tienda.pedidos] Pedido 17411 creado
+2026-11-30 13:43:56,375 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:44:02,003 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:44:15,412 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:44:27,440 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:44:31,307 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:44:32,791 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:44:35,715 INFO [tienda.pedidos] Pedido 99822 creado
+2026-11-30 13:44:40,690 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:44:47,775 INFO [tienda.pedidos] Pedido 38532 creado
+2026-11-30 13:44:49,263 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:44:51,102 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:44:52,758 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:44:58,610 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:45:00,742 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:45:12,723 INFO [tienda.pedidos] Pedido 46785 creado
+2026-11-30 13:45:15,198 INFO [tienda.pedidos] Pedido 12968 creado
+2026-11-30 13:45:18,693 INFO [tienda.pedidos] Pedido 60019 creado
+2026-11-30 13:45:31,745 INFO [tienda.pedidos] Pedido 80045 creado
+2026-11-30 13:45:35,456 INFO [tienda.pedidos] Pedido 34202 creado
+2026-11-30 13:45:41,714 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:45:43,202 INFO [tienda.pedidos] Pedido 97947 creado
+2026-11-30 13:46:07,043 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:46:10,229 INFO [tienda.pedidos] Pedido 65127 creado
+2026-11-30 13:46:14,306 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:46:21,735 INFO [tienda.pedidos] Pedido 38526 creado
+2026-11-30 13:46:31,948 INFO [tienda.pedidos] Pedido 38353 creado
+2026-11-30 13:46:34,529 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:46:44,541 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:46:45,664 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:47:03,263 INFO [tienda.pedidos] Pedido 82595 creado
+2026-11-30 13:47:16,187 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:47:19,577 INFO [tienda.pedidos] Pedido 90528 creado
+2026-11-30 13:47:39,546 INFO [tienda.pedidos] Pedido 39423 creado
+2026-11-30 13:47:50,895 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 13:47:58,905 INFO [tienda.pedidos] Pedido 20033 creado
+2026-11-30 13:48:01,986 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:48:05,251 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:48:17,086 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:48:19,489 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:48:30,114 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:48:30,168 INFO [tienda.pedidos] Pedido 94121 creado
+2026-11-30 13:48:35,356 INFO [tienda.pedidos] Pedido 17096 creado
+2026-11-30 13:48:35,798 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:48:46,337 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:48:58,035 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:49:24,119 INFO [tienda.pedidos] Pedido 78616 creado
+2026-11-30 13:49:28,393 INFO [tienda.pedidos] Pedido 97157 creado
+2026-11-30 13:50:00,031 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:50:07,231 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:50:12,070 INFO [tienda.pedidos] Pedido 37116 creado
+2026-11-30 13:50:12,198 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:50:23,711 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:50:45,630 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:51:10,385 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:51:18,416 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:51:30,014 INFO [tienda.pedidos] Pedido 49840 creado
+2026-11-30 13:51:39,291 INFO [tienda.pedidos] Pedido 28168 creado
+2026-11-30 13:51:42,654 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:51:44,058 INFO [tienda.pedidos] Pedido 95557 creado
+2026-11-30 13:51:45,036 INFO [tienda.pedidos] Pedido 92269 creado
+2026-11-30 13:51:50,302 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:51:50,442 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:51:52,824 INFO [tienda.pedidos] Pedido 18163 creado
+2026-11-30 13:51:52,838 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:52:37,477 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:52:40,101 INFO [tienda.pedidos] Pedido 15960 creado
+2026-11-30 13:52:47,702 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:53:09,698 INFO [tienda.pedidos] Pedido 93059 creado
+2026-11-30 13:53:10,514 INFO [tienda.pedidos] Pedido 18788 creado
+2026-11-30 13:53:22,237 INFO [tienda.pedidos] Pedido 65562 creado
+2026-11-30 13:53:41,696 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:53:48,600 INFO [tienda.pedidos] Pedido 38514 creado
+2026-11-30 13:53:50,539 INFO [tienda.pedidos] Pedido 96139 creado
+2026-11-30 13:54:03,875 INFO [tienda.pedidos] Pedido 15489 creado
+2026-11-30 13:54:04,154 INFO [tienda.pedidos] Pedido 36154 creado
+2026-11-30 13:54:14,582 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:54:19,500 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:54:25,394 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:54:25,427 INFO [tienda.pedidos] Pedido 31170 creado
+2026-11-30 13:54:34,690 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:54:37,260 INFO [tienda.pedidos] Pedido 60025 creado
+2026-11-30 13:54:47,425 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:54:59,461 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:55:04,786 INFO [tienda.pedidos] Pedido 20255 creado
+2026-11-30 13:55:13,385 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:55:22,800 INFO [tienda.pedidos] Pedido 17023 creado
+2026-11-30 13:55:36,396 INFO [tienda.pedidos] Pedido 97646 creado
+2026-11-30 13:55:37,471 INFO [tienda.pedidos] Pedido 43277 creado
+2026-11-30 13:55:44,491 INFO [tienda.pedidos] Pedido 51466 creado
+2026-11-30 13:55:48,530 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:55:48,561 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:55:49,464 INFO [tienda.pedidos] Pedido 74514 creado
+2026-11-30 13:55:55,440 INFO [tienda.pedidos] Pedido 59349 creado
+2026-11-30 13:56:04,048 INFO [tienda.pedidos] Pedido 82351 creado
+2026-11-30 13:56:05,885 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:56:08,194 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:56:09,150 INFO [tienda.pedidos] Pedido 68782 creado
+2026-11-30 13:56:15,252 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:56:27,581 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 13:56:39,678 INFO [tienda.pedidos] Pedido 88596 creado
+2026-11-30 13:56:40,048 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:56:56,582 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:57:00,434 INFO [tienda.pedidos] Pedido 48833 creado
+2026-11-30 13:57:11,625 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:57:26,063 INFO [tienda.pedidos] Pedido 64055 creado
+2026-11-30 13:57:33,348 INFO [tienda.pedidos] Pedido 17054 creado
+2026-11-30 13:57:39,714 INFO [tienda.pedidos] Pedido 10237 creado
+2026-11-30 13:57:44,360 INFO [tienda.pedidos] Pedido 81455 creado
+2026-11-30 13:57:55,459 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:58:35,915 INFO [tienda.pedidos] Pedido 42068 creado
+2026-11-30 13:58:36,280 INFO [tienda.pedidos] Pedido 58422 creado
+2026-11-30 13:58:38,656 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 13:58:47,047 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 13:58:53,555 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 13:59:23,631 INFO [tienda.pedidos] Pedido 53047 creado
+2026-11-30 13:59:47,254 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 14:00:12,841 INFO [tienda.pedidos] Pedido 43817 creado
+2026-11-30 14:00:20,546 INFO [tienda.pedidos] Pedido 84605 creado
+2026-11-30 14:00:20,943 INFO [tienda.pedidos] Pedido 15900 creado
+2026-11-30 14:00:30,247 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:00:37,226 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:00:44,467 INFO [tienda.pedidos] Pedido 26311 creado
+2026-11-30 14:00:56,366 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:01:03,764 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:01:16,450 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:01:40,430 INFO [tienda.pedidos] Pedido 56168 creado
+2026-11-30 14:01:50,053 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:02:01,634 INFO [tienda.pedidos] Pedido 56061 creado
+2026-11-30 14:02:07,265 INFO [tienda.pedidos] Pedido 42055 creado
+2026-11-30 14:02:09,018 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:02:13,472 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:02:19,548 INFO [tienda.pedidos] Pedido 58746 creado
+2026-11-30 14:02:23,378 INFO [tienda.pedidos] Pedido 91749 creado
+2026-11-30 14:02:37,408 INFO [tienda.pedidos] Pedido 87455 creado
+2026-11-30 14:02:46,414 INFO [tienda.pedidos] Pedido 27331 creado
+2026-11-30 14:03:04,315 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:03:10,386 INFO [tienda.pedidos] Pedido 89028 creado
+2026-11-30 14:03:18,019 INFO [tienda.pedidos] Pedido 61242 creado
+2026-11-30 14:03:26,482 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:03:27,117 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:03:30,710 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:03:40,794 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:03:47,582 INFO [tienda.pedidos] Pedido 37629 creado
+2026-11-30 14:03:53,220 INFO [tienda.pedidos] Pedido 57136 creado
+2026-11-30 14:04:01,605 INFO [tienda.pedidos] Pedido 98362 creado
+2026-11-30 14:04:12,874 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:04:24,379 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:04:33,098 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:04:40,299 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:04:52,488 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:05:06,449 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:05:12,649 INFO [tienda.pedidos] Pedido 57544 creado
+2026-11-30 14:05:20,295 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:05:39,818 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:05:41,636 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:05:42,186 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:05:42,304 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:05:45,660 INFO [tienda.pedidos] Pedido 20988 creado
+2026-11-30 14:05:51,770 INFO [tienda.pedidos] Pedido 36229 creado
+2026-11-30 14:06:03,788 INFO [tienda.pedidos] Pedido 11221 creado
+2026-11-30 14:06:11,490 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 14:06:11,706 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:06:15,291 INFO [tienda.pedidos] Pedido 14703 creado
+2026-11-30 14:06:18,496 INFO [tienda.pedidos] Pedido 98954 creado
+2026-11-30 14:06:43,835 INFO [tienda.pedidos] Pedido 72246 creado
+2026-11-30 14:06:46,058 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:06:50,687 INFO [tienda.pedidos] Pedido 32821 creado
+2026-11-30 14:07:03,361 INFO [tienda.pedidos] Pedido 62682 creado
+2026-11-30 14:07:11,368 INFO [tienda.pedidos] Pedido 68547 creado
+2026-11-30 14:07:13,412 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:07:15,069 INFO [tienda.pedidos] Pedido 79288 creado
+2026-11-30 14:07:41,082 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:07:52,822 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:07:53,728 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:08:08,666 INFO [tienda.pedidos] Pedido 28342 creado
+2026-11-30 14:08:16,439 INFO [tienda.pedidos] Pedido 15769 creado
+2026-11-30 14:08:24,616 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:08:29,942 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:08:56,601 INFO [tienda.pedidos] Pedido 22783 creado
+2026-11-30 14:09:04,026 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:09:06,000 INFO [tienda.pedidos] Pedido 81449 creado
+2026-11-30 14:09:08,605 INFO [tienda.pedidos] Pedido 18001 creado
+2026-11-30 14:09:41,140 INFO [tienda.pedidos] Pedido 88129 creado
+2026-11-30 14:10:00,273 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:10:02,502 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:10:03,161 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:10:06,784 INFO [tienda.pedidos] Pedido 17367 creado
+2026-11-30 14:10:11,619 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:10:25,447 INFO [tienda.pedidos] Pedido 53476 creado
+2026-11-30 14:10:27,596 INFO [tienda.pedidos] Pedido 77139 creado
+2026-11-30 14:10:32,433 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:10:33,299 INFO [tienda.pedidos] Pedido 35817 creado
+2026-11-30 14:10:36,734 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:10:40,388 INFO [tienda.pedidos] Pedido 87069 creado
+2026-11-30 14:10:55,056 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:10:55,721 INFO [tienda.pedidos] Pedido 29542 creado
+2026-11-30 14:11:06,872 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:11:07,184 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:12:01,070 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:12:04,106 INFO [tienda.pedidos] Pedido 75136 creado
+2026-11-30 14:12:12,850 INFO [tienda.pedidos] Pedido 62579 creado
+2026-11-30 14:12:18,160 INFO [tienda.pedidos] Pedido 99310 creado
+2026-11-30 14:12:30,584 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:12:35,432 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:12:49,133 INFO [tienda.pedidos] Pedido 50453 creado
+2026-11-30 14:12:54,285 INFO [tienda.pedidos] Pedido 46295 creado
+2026-11-30 14:12:55,083 INFO [tienda.pedidos] Pedido 28979 creado
+2026-11-30 14:13:04,497 INFO [tienda.pedidos] Pedido 97071 creado
+2026-11-30 14:13:14,868 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:13:16,234 INFO [tienda.pedidos] Pedido 40537 creado
+2026-11-30 14:13:37,678 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:14:06,230 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:14:50,009 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:14:51,535 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 14:15:07,734 INFO [tienda.pedidos] Pedido 96049 creado
+2026-11-30 14:15:19,165 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:15:21,365 INFO [tienda.pedidos] Pedido 49722 creado
+2026-11-30 14:15:24,951 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:15:27,215 INFO [tienda.pedidos] Pedido 11692 creado
+2026-11-30 14:15:31,714 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:15:47,390 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:16:03,311 INFO [tienda.pedidos] Pedido 45008 creado
+2026-11-30 14:16:23,844 INFO [tienda.pedidos] Pedido 34220 creado
+2026-11-30 14:16:27,573 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:16:43,392 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:16:43,691 INFO [tienda.pedidos] Pedido 47525 creado
+2026-11-30 14:16:45,580 INFO [tienda.pedidos] Pedido 46492 creado
+2026-11-30 14:17:28,808 INFO [tienda.pedidos] Pedido 41749 creado
+2026-11-30 14:17:30,258 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:17:34,044 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:17:35,765 INFO [tienda.pedidos] Pedido 69664 creado
+2026-11-30 14:17:50,905 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:18:04,888 INFO [tienda.pedidos] Pedido 99358 creado
+2026-11-30 14:18:15,541 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:18:24,726 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:18:26,602 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:18:33,701 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 14:19:06,091 INFO [tienda.pedidos] Pedido 71795 creado
+2026-11-30 14:19:18,107 INFO [tienda.pedidos] Pedido 33207 creado
+2026-11-30 14:19:38,531 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:19:44,329 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:19:48,214 INFO [tienda.pedidos] Pedido 21974 creado
+2026-11-30 14:19:53,127 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:19:54,644 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:20:14,953 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:20:20,666 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:20:41,509 INFO [tienda.pedidos] Pedido 96331 creado
+2026-11-30 14:20:46,151 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:20:46,451 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:01,874 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:05,586 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:08,321 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:21:09,148 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:16,416 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:19,452 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:22,355 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:21:22,696 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:21:26,925 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:21:48,555 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:21:55,696 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:22:03,036 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:22:06,602 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:22:10,737 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:22:13,980 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:22:17,745 INFO [tienda.pedidos] Pedido 95666 creado
+2026-11-30 14:22:42,173 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:22:46,788 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:22:53,108 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:23:12,303 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:23:20,459 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:23:29,817 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:23:34,382 INFO [tienda.pedidos] Pedido 85914 creado
+2026-11-30 14:23:57,408 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:23:57,648 INFO [tienda.pedidos] Pedido 73109 creado
+2026-11-30 14:24:20,969 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:24:27,523 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:24:45,323 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:25:12,146 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:25:24,514 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:25:42,864 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:25:51,626 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:25:58,177 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:26:07,336 INFO [tienda.pedidos] Pedido 81024 creado
+2026-11-30 14:26:07,520 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:26:26,762 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:26:29,990 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:26:31,943 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:26:32,210 INFO [tienda.pedidos] Pedido 88269 creado
+2026-11-30 14:26:32,995 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+2026-11-30 14:26:38,390 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:26:44,389 INFO [tienda.pedidos] Pedido 27761 creado
+2026-11-30 14:27:22,073 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:27:31,444 INFO [tienda.pedidos] Pedido 60677 creado
+2026-11-30 14:27:37,961 INFO [tienda.pedidos] Pedido 62645 creado
+2026-11-30 14:27:38,488 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:27:47,764 ERROR [pagos.cliente] Tiempo de espera agotado con el proveedor de pagos (timeout=5s)
+Traceback (most recent call last):
+  File "tienda/pagos/cliente.py", line 88, in cobrar
+    respuesta = self.http.post(url, json=payload, timeout=5)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='pagos.example', port=443): Read timed out. (read timeout=5)
+2026-11-30 14:28:08,176 INFO [tienda.pedidos] Pedido 72759 creado
+2026-11-30 14:28:15,815 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:28:20,256 INFO [tienda.pedidos] Pedido 75255 creado
+2026-11-30 14:28:23,416 INFO [tienda.pedidos] Pedido 18810 creado
+2026-11-30 14:28:24,770 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:28:25,162 INFO [tienda.pedidos] Pedido 90377 creado
+2026-11-30 14:28:43,371 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:28:49,790 INFO [tienda.pedidos] Pedido 77531 creado
+2026-11-30 14:28:50,649 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:28:50,933 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:28:57,687 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:29:06,615 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:29:23,731 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:29:48,905 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:29:50,257 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:29:52,239 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:30:03,423 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:30:16,346 INFO [tienda.pedidos] Pedido 17512 creado
+2026-11-30 14:30:19,392 INFO [tienda.pedidos] Pedido 81731 creado
+2026-11-30 14:30:30,335 INFO [tienda.pedidos] Pedido 12815 creado
+2026-11-30 14:30:33,872 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:30:38,848 INFO [tienda.pedidos] Pedido 63369 creado
+2026-11-30 14:30:39,162 INFO [tienda.pedidos] Pedido 93859 creado
+2026-11-30 14:30:42,004 INFO [tienda.pedidos] Pedido 86526 creado
+2026-11-30 14:30:43,174 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:30:49,208 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:30:51,938 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:30:52,859 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:31:01,173 INFO [tienda.pedidos] Pedido 73395 creado
+2026-11-30 14:31:04,931 INFO [tienda.pedidos] Pedido 81996 creado
+2026-11-30 14:31:23,889 INFO [tienda.pedidos] Pedido 53920 creado
+2026-11-30 14:31:39,531 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:31:49,391 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:31:50,840 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:31:57,036 INFO [tienda.pedidos] Pedido 25071 creado
+2026-11-30 14:31:57,580 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:32:00,105 INFO [tienda.pedidos] Pedido 81593 creado
+2026-11-30 14:32:11,739 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:32:24,890 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:32:57,377 INFO [tienda.pedidos] Pedido 28112 creado
+2026-11-30 14:33:15,386 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:34:07,786 INFO [tienda.pedidos] Pedido 39340 creado
+2026-11-30 14:34:10,399 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:34:15,827 INFO [tienda.pedidos] Pedido 30015 creado
+2026-11-30 14:34:21,375 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:34:27,130 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:34:36,879 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:34:40,854 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:34:44,775 INFO [tienda.pedidos] Pedido 13078 creado
+2026-11-30 14:35:04,111 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:35:05,618 INFO [tienda.pedidos] Pedido 48120 creado
+2026-11-30 14:35:08,616 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:35:36,125 INFO [tienda.pedidos] Pedido 44630 creado
+2026-11-30 14:35:41,263 INFO [tienda.pedidos] Pedido 60208 creado
+2026-11-30 14:36:09,670 INFO [tienda.pedidos] Pedido 43633 creado
+2026-11-30 14:36:16,868 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:36:25,594 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:36:35,578 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:36:40,201 INFO [tienda.pedidos] Pedido 75593 creado
+2026-11-30 14:37:12,495 INFO [tienda.pedidos] Pedido 91356 creado
+2026-11-30 14:37:20,496 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:37:35,794 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:37:47,076 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:37:47,133 INFO [tienda.pedidos] Pedido 59753 creado
+2026-11-30 14:37:50,356 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:38:07,562 INFO [tienda.pedidos] Pedido 82088 creado
+2026-11-30 14:38:09,101 INFO [tienda.pedidos] Pedido 11792 creado
+2026-11-30 14:38:23,011 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:38:35,821 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:38:55,363 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:39:02,616 INFO [tienda.pedidos] Pedido 60281 creado
+2026-11-30 14:39:10,071 INFO [tienda.pedidos] Pedido 20964 creado
+2026-11-30 14:39:24,424 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:39:41,319 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:39:43,308 INFO [tienda.pedidos] Pedido 17606 creado
+2026-11-30 14:39:43,517 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:39:50,034 INFO [tienda.pedidos] Pedido 91595 creado
+2026-11-30 14:39:58,293 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:40:15,198 INFO [tienda.pedidos] Pedido 24229 creado
+2026-11-30 14:40:16,471 INFO [tienda.pedidos] Pedido 36678 creado
+2026-11-30 14:40:18,997 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:40:34,175 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:40:37,485 INFO [tienda.pedidos] Pedido 99497 creado
+2026-11-30 14:40:55,255 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:41:08,804 INFO [tienda.pedidos] Pedido 29692 creado
+2026-11-30 14:42:01,336 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:42:02,386 INFO [tienda.pedidos] Pedido 35285 creado
+2026-11-30 14:42:38,000 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:42:39,147 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:42:49,755 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:42:53,351 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:42:57,305 INFO [tienda.pedidos] Pedido 17432 creado
+2026-11-30 14:42:59,855 INFO [tienda.pedidos] Pedido 34956 creado
+2026-11-30 14:43:24,392 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:44:10,308 INFO [tienda.pedidos] Pedido 57203 creado
+2026-11-30 14:44:18,937 INFO [tienda.pedidos] Pedido 35326 creado
+2026-11-30 14:44:23,202 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:44:30,294 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:44:32,819 INFO [tienda.pedidos] Pedido 14601 creado
+2026-11-30 14:44:37,458 INFO [tienda.pedidos] Pedido 86092 creado
+2026-11-30 14:44:38,551 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:44:41,176 INFO [tienda.pedidos] Pedido 41472 creado
+2026-11-30 14:44:53,763 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:44:55,666 INFO [tienda.pedidos] Pedido 90406 creado
+2026-11-30 14:44:58,487 INFO [tienda.pedidos] Pedido 87458 creado
+2026-11-30 14:45:22,560 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:45:24,023 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:45:32,706 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:45:37,668 INFO [tienda.pedidos] Pedido 99956 creado
+2026-11-30 14:45:42,176 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:45:46,366 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:45:54,728 INFO [tienda.pedidos] Pedido 14815 creado
+2026-11-30 14:45:58,857 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:46:00,033 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:46:01,997 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:46:11,307 INFO [tienda.pedidos] Pedido 30583 creado
+2026-11-30 14:46:40,488 INFO [tienda.pedidos] Pedido 32627 creado
+2026-11-30 14:46:43,157 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:46:51,999 INFO [tienda.pedidos] Pedido 40768 creado
+2026-11-30 14:47:24,958 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:47:29,074 INFO [tienda.pedidos] Pedido 22302 creado
+2026-11-30 14:47:52,554 INFO [tienda.pedidos] Pedido 86313 creado
+2026-11-30 14:47:57,168 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:47:58,552 INFO [tienda.pedidos] Pedido 30706 creado
+2026-11-30 14:48:05,480 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:48:15,085 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:48:34,300 INFO [tienda.pedidos] Pedido 74442 creado
+2026-11-30 14:48:39,763 INFO [tienda.pedidos] Pedido 76149 creado
+2026-11-30 14:48:53,085 INFO [tienda.pedidos] Pedido 63031 creado
+2026-11-30 14:48:56,141 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:48:57,297 INFO [tienda.pedidos] Pedido 91346 creado
+2026-11-30 14:49:06,437 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:49:08,121 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:49:24,866 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:49:32,130 INFO [tienda.pedidos] Pedido 97301 creado
+2026-11-30 14:49:42,600 INFO [tienda.pedidos] Pedido 40435 creado
+2026-11-30 14:50:13,621 INFO [tienda.pedidos] Pedido 95625 creado
+2026-11-30 14:50:21,728 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:50:33,799 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 14:50:42,297 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:50:48,834 INFO [tienda.pedidos] Pedido 87330 creado
+2026-11-30 14:51:04,249 INFO [tienda.pedidos] Pedido 82201 creado
+2026-11-30 14:51:20,151 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:51:21,318 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:51:41,855 INFO [tienda.pedidos] Pedido 12330 creado
+2026-11-30 14:51:44,089 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:51:49,577 INFO [tienda.pedidos] Pedido 39721 creado
+2026-11-30 14:51:54,170 INFO [tienda.pedidos] Pedido 51381 creado
+2026-11-30 14:51:54,882 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:52:14,372 INFO [tienda.pedidos] Pedido 57096 creado
+2026-11-30 14:52:31,392 INFO [tienda.pedidos] Pedido 31326 creado
+2026-11-30 14:53:29,575 INFO [tienda.pedidos] Pedido 15873 creado
+2026-11-30 14:53:36,317 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:53:58,824 INFO [tienda.pedidos] Pedido 30749 creado
+2026-11-30 14:54:04,634 INFO [tienda.pedidos] Pedido 14142 creado
+2026-11-30 14:54:06,040 INFO [tienda.pedidos] Pedido 68396 creado
+2026-11-30 14:54:31,063 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:54:58,502 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:54:59,526 INFO [tienda.pedidos] Pedido 97556 creado
+2026-11-30 14:55:13,794 INFO [tienda.pedidos] Pedido 45285 creado
+2026-11-30 14:55:18,660 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:55:34,521 INFO [tienda.pedidos] Pedido 85597 creado
+2026-11-30 14:55:47,429 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:55:55,111 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:55:59,892 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:56:03,665 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:56:08,558 INFO [tienda.pedidos] Pedido 58627 creado
+2026-11-30 14:56:23,418 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:56:41,819 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:56:53,669 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:56:54,799 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:56:55,354 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:57:06,273 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:57:31,323 INFO [tienda.pedidos] Pedido 99769 creado
+2026-11-30 14:57:34,858 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:57:37,026 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:57:57,812 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 14:58:06,184 INFO [tienda.pedidos] Pedido 78076 creado
+2026-11-30 14:58:24,951 INFO [tienda.pedidos] Pedido 30501 creado
+2026-11-30 14:58:37,810 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:58:42,420 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:58:44,908 INFO [tienda.pedidos] Pedido 50416 creado
+2026-11-30 14:58:45,988 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:59:13,583 INFO [tienda.pedidos] Pedido 96527 creado
+2026-11-30 14:59:17,518 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 14:59:22,465 INFO [tienda.pedidos] Pedido 13085 creado
+2026-11-30 14:59:31,279 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:59:33,353 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 14:59:34,348 INFO [tienda.pedidos] Pedido 16239 creado
+2026-11-30 14:59:45,437 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:00:02,576 INFO [tienda.pedidos] Pedido 73704 creado
+2026-11-30 15:00:04,935 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:00:33,038 INFO [tienda.pedidos] Pedido 53019 creado
+2026-11-30 15:00:52,427 INFO [tienda.pedidos] Pedido 28644 creado
+2026-11-30 15:01:04,465 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:01:07,320 INFO [tienda.pedidos] Pedido 53966 creado
+2026-11-30 15:01:10,669 INFO [tienda.pedidos] Pedido 60521 creado
+2026-11-30 15:01:12,274 INFO [tienda.pedidos] Pedido 77738 creado
+2026-11-30 15:01:32,577 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:01:48,723 INFO [tienda.pedidos] Pedido 67114 creado
+2026-11-30 15:01:56,384 INFO [tienda.pedidos] Pedido 46412 creado
+2026-11-30 15:02:11,202 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:02:19,696 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:02:21,375 INFO [tienda.pedidos] Pedido 11868 creado
+2026-11-30 15:02:56,531 INFO [tienda.pedidos] Pedido 66769 creado
+2026-11-30 15:02:56,574 INFO [tienda.pedidos] Pedido 46425 creado
+2026-11-30 15:03:16,671 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:03:20,275 INFO [tienda.pedidos] Pedido 95898 creado
+2026-11-30 15:03:24,689 INFO [tienda.pedidos] Pedido 26137 creado
+2026-11-30 15:04:16,433 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:05:01,370 INFO [tienda.pedidos] Pedido 41877 creado
+2026-11-30 15:05:13,916 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:05:14,986 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:05:15,575 INFO [tienda.pedidos] Pedido 44382 creado
+2026-11-30 15:05:25,493 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:05:27,146 INFO [tienda.pedidos] Pedido 54989 creado
+2026-11-30 15:05:38,406 INFO [tienda.pedidos] Pedido 73095 creado
+2026-11-30 15:05:46,752 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:05:52,181 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:05:53,216 INFO [tienda.pedidos] Pedido 97067 creado
+2026-11-30 15:05:56,614 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:05:57,174 INFO [tienda.pedidos] Pedido 96216 creado
+2026-11-30 15:05:57,470 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:06:16,188 INFO [tienda.pedidos] Pedido 95102 creado
+2026-11-30 15:06:25,184 INFO [tienda.pedidos] Pedido 40451 creado
+2026-11-30 15:06:43,002 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:06:49,726 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:06:55,123 INFO [tienda.pedidos] Pedido 65272 creado
+2026-11-30 15:06:58,998 INFO [tienda.pedidos] Pedido 10722 creado
+2026-11-30 15:07:01,674 INFO [tienda.pedidos] Pedido 29697 creado
+2026-11-30 15:07:05,124 INFO [tienda.pedidos] Pedido 61634 creado
+2026-11-30 15:07:25,292 INFO [tienda.pedidos] Pedido 36710 creado
+2026-11-30 15:07:41,264 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:07:57,295 INFO [tienda.pedidos] Pedido 84593 creado
+2026-11-30 15:08:02,525 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:08:29,873 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:08:39,519 INFO [tienda.pedidos] Pedido 48056 creado
+2026-11-30 15:08:49,430 INFO [tienda.pedidos] Pedido 44684 creado
+2026-11-30 15:09:03,324 INFO [tienda.pedidos] Pedido 72702 creado
+2026-11-30 15:09:09,506 INFO [tienda.pedidos] Pedido 20200 creado
+2026-11-30 15:09:14,956 INFO [tienda.pedidos] Pedido 34988 creado
+2026-11-30 15:09:19,077 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:09:33,295 INFO [tienda.pedidos] Pedido 68966 creado
+2026-11-30 15:09:54,881 INFO [tienda.pedidos] Pedido 54791 creado
+2026-11-30 15:10:02,087 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:10:48,755 INFO [tienda.pedidos] Pedido 26767 creado
+2026-11-30 15:10:58,111 INFO [tienda.pedidos] Pedido 32252 creado
+2026-11-30 15:10:58,570 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 15:11:15,617 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:11:36,885 INFO [tienda.pedidos] Pedido 11819 creado
+2026-11-30 15:11:50,721 INFO [tienda.pedidos] Pedido 42762 creado
+2026-11-30 15:12:09,862 INFO [tienda.pedidos] Pedido 35656 creado
+2026-11-30 15:12:12,497 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:12:20,541 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:12:25,771 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:12:26,433 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:12:37,196 INFO [tienda.pedidos] Pedido 58978 creado
+2026-11-30 15:12:43,959 INFO [tienda.pedidos] Pedido 63698 creado
+2026-11-30 15:13:13,904 INFO [tienda.pedidos] Pedido 66149 creado
+2026-11-30 15:13:27,737 INFO [tienda.pedidos] Pedido 58874 creado
+2026-11-30 15:13:37,981 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 15:13:41,667 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:13:57,489 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:14:35,656 INFO [tienda.pedidos] Pedido 53925 creado
+2026-11-30 15:14:35,951 INFO [tienda.pedidos] Pedido 62494 creado
+2026-11-30 15:14:37,217 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:14:56,595 INFO [tienda.pedidos] Pedido 58055 creado
+2026-11-30 15:15:00,991 INFO [tienda.pedidos] Pedido 71947 creado
+2026-11-30 15:15:03,986 INFO [tienda.pedidos] Pedido 81856 creado
+2026-11-30 15:15:04,554 INFO [tienda.pedidos] Pedido 96082 creado
+2026-11-30 15:15:16,604 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:15:21,219 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:15:23,604 INFO [tienda.pedidos] Pedido 99733 creado
+2026-11-30 15:15:26,047 INFO [tienda.pedidos] Pedido 55236 creado
+2026-11-30 15:15:38,700 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:15:39,852 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:15:56,888 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:15:58,013 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:16:02,306 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:16:12,333 INFO [tienda.pedidos] Pedido 56952 creado
+2026-11-30 15:16:17,634 INFO [tienda.pedidos] Pedido 50575 creado
+2026-11-30 15:16:48,340 INFO [tienda.pedidos] Pedido 33188 creado
+2026-11-30 15:16:53,363 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:17:05,511 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:17:13,419 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:17:28,942 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:17:52,812 INFO [tienda.pedidos] Pedido 11176 creado
+2026-11-30 15:17:55,155 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:17:57,995 INFO [tienda.pedidos] Pedido 61966 creado
+2026-11-30 15:18:04,308 INFO [tienda.pedidos] Pedido 19144 creado
+2026-11-30 15:18:16,410 INFO [tienda.pedidos] Pedido 46123 creado
+2026-11-30 15:18:37,037 INFO [tienda.pedidos] Pedido 38283 creado
+2026-11-30 15:18:41,435 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:18:41,475 INFO [tienda.pedidos] Pedido 23682 creado
+2026-11-30 15:18:42,020 INFO [tienda.pedidos] Pedido 57544 creado
+2026-11-30 15:18:52,754 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:19:23,131 INFO [tienda.pedidos] Pedido 78085 creado
+2026-11-30 15:19:28,236 INFO [tienda.pedidos] Pedido 86695 creado
+2026-11-30 15:19:36,283 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:19:36,715 INFO [tienda.pedidos] Pedido 17775 creado
+2026-11-30 15:19:39,949 INFO [tienda.pedidos] Pedido 72244 creado
+2026-11-30 15:20:02,929 INFO [tienda.pedidos] Pedido 26490 creado
+2026-11-30 15:20:07,547 INFO [tienda.pedidos] Pedido 21713 creado
+2026-11-30 15:20:07,611 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:20:09,333 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 15:20:23,853 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:20:31,435 INFO [tienda.pedidos] Pedido 18881 creado
+2026-11-30 15:20:32,274 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:20:34,495 INFO [tienda.pedidos] Pedido 68060 creado
+2026-11-30 15:20:36,867 INFO [tienda.pedidos] Pedido 45031 creado
+2026-11-30 15:20:46,596 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:21:05,811 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:21:32,017 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:21:58,875 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:22:06,963 INFO [tienda.pedidos] Pedido 45847 creado
+2026-11-30 15:22:07,082 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:22:14,641 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:22:42,114 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:22:44,562 INFO [tienda.pedidos] Pedido 16661 creado
+2026-11-30 15:23:17,916 INFO [tienda.pedidos] Pedido 18899 creado
+2026-11-30 15:23:21,053 INFO [tienda.pedidos] Pedido 61545 creado
+2026-11-30 15:23:28,804 INFO [tienda.pedidos] Pedido 27042 creado
+2026-11-30 15:23:30,523 INFO [tienda.pedidos] Pedido 64969 creado
+2026-11-30 15:23:35,063 INFO [tienda.pedidos] Pedido 20032 creado
+2026-11-30 15:23:37,524 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:23:41,147 INFO [tienda.pedidos] Pedido 11882 creado
+2026-11-30 15:23:55,584 INFO [tienda.pedidos] Pedido 86247 creado
+2026-11-30 15:24:09,180 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:24:11,941 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:24:13,274 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:24:26,969 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:24:31,763 INFO [tienda.pedidos] Pedido 22780 creado
+2026-11-30 15:24:45,792 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:24:48,745 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:24:51,173 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:24:56,711 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:24:57,556 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:25:12,740 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:25:17,405 INFO [tienda.pedidos] Pedido 79388 creado
+2026-11-30 15:25:39,882 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:25:52,992 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:25:56,814 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:26:18,394 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:26:27,987 INFO [tienda.pedidos] Pedido 82598 creado
+2026-11-30 15:26:33,693 INFO [tienda.pedidos] Pedido 42050 creado
+2026-11-30 15:26:34,371 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:26:36,162 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:26:37,293 INFO [tienda.pedidos] Pedido 85190 creado
+2026-11-30 15:26:52,510 INFO [tienda.pedidos] Pedido 55626 creado
+2026-11-30 15:26:56,612 INFO [tienda.pedidos] Pedido 92742 creado
+2026-11-30 15:27:00,404 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:27:04,815 INFO [tienda.pedidos] Pedido 12811 creado
+2026-11-30 15:27:06,451 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:27:09,952 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:27:12,393 INFO [tienda.pedidos] Pedido 88616 creado
+2026-11-30 15:27:19,614 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:27:31,735 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:28:10,387 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:28:16,101 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:28:17,723 INFO [tienda.pedidos] Pedido 52211 creado
+2026-11-30 15:28:26,993 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:28:30,398 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:28:31,093 ERROR [tienda.correo] No se pudo enviar el correo de confirmación
+2026-11-30 15:28:35,467 INFO [tienda.pedidos] Pedido 81563 creado
+2026-11-30 15:28:36,393 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:28:38,309 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:28:39,586 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:28:44,211 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:28:57,102 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:29:17,595 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:29:25,218 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:29:26,284 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:29:32,131 INFO [tienda.pedidos] Pedido 39718 creado
+2026-11-30 15:29:57,215 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:30:22,723 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:30:26,157 INFO [tienda.pedidos] Pedido 93079 creado
+2026-11-30 15:30:42,560 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:30:46,371 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:30:49,040 INFO [tienda.pedidos] Pedido 69316 creado
+2026-11-30 15:30:54,516 INFO [tienda.pedidos] Pedido 33026 creado
+2026-11-30 15:31:16,357 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:31:22,403 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:31:35,355 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:31:47,128 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:31:51,868 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:32:02,471 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:33:17,131 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:33:22,896 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:33:29,511 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:33:37,142 INFO [tienda.pedidos] Pedido 70569 creado
+2026-11-30 15:33:47,531 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:33:56,724 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:33:57,433 INFO [tienda.pedidos] Pedido 67877 creado
+2026-11-30 15:34:04,043 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:34:07,364 INFO [tienda.pedidos] Pedido 38797 creado
+2026-11-30 15:34:39,504 INFO [tienda.pedidos] Pedido 95125 creado
+2026-11-30 15:34:41,770 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:34:46,567 INFO [tienda.pedidos] Pedido 59922 creado
+2026-11-30 15:35:44,762 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:35:50,027 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:36:03,743 INFO [tienda.pedidos] Pedido 56420 creado
+2026-11-30 15:36:34,432 INFO [tienda.pedidos] Pedido 22001 creado
+2026-11-30 15:36:35,347 INFO [tienda.pedidos] Pedido 47698 creado
+2026-11-30 15:36:39,625 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:36:43,075 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:36:56,254 INFO [tienda.pedidos] Pedido 98520 creado
+2026-11-30 15:37:01,111 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:37:04,197 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:37:06,819 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:37:23,353 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:37:35,931 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:37:55,684 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:38:07,536 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:38:12,633 INFO [tienda.pedidos] Pedido 20967 creado
+2026-11-30 15:38:13,210 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:38:14,051 INFO [tienda.pedidos] Pedido 23094 creado
+2026-11-30 15:38:21,609 INFO [tienda.pedidos] Pedido 37883 creado
+2026-11-30 15:38:22,881 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:38:29,394 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:38:51,633 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:39:00,372 INFO [tienda.pedidos] Pedido 14302 creado
+2026-11-30 15:39:07,705 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:39:44,708 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:39:47,225 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:39:47,837 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:39:54,094 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:40:20,328 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:40:44,782 INFO [tienda.pedidos] Pedido 61377 creado
+2026-11-30 15:40:48,685 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:40:58,064 INFO [tienda.pedidos] Pedido 40033 creado
+2026-11-30 15:41:01,847 INFO [tienda.pedidos] Pedido 35898 creado
+2026-11-30 15:41:17,300 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:41:24,834 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:41:55,640 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:42:03,997 INFO [tienda.pedidos] Pedido 27589 creado
+2026-11-30 15:42:25,439 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:42:36,429 INFO [tienda.pedidos] Pedido 29955 creado
+2026-11-30 15:42:39,900 INFO [tienda.pedidos] Pedido 80882 creado
+2026-11-30 15:42:40,781 INFO [tienda.pedidos] Pedido 27735 creado
+2026-11-30 15:42:44,063 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:42:53,252 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:42:55,812 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:43:06,821 INFO [tienda.pedidos] Pedido 98588 creado
+2026-11-30 15:43:07,662 INFO [tienda.pedidos] Pedido 20369 creado
+2026-11-30 15:43:09,586 INFO [tienda.pedidos] Pedido 35725 creado
+2026-11-30 15:43:49,155 INFO [tienda.pedidos] Pedido 18236 creado
+2026-11-30 15:43:51,975 INFO [tienda.pedidos] Pedido 25430 creado
+2026-11-30 15:44:01,828 INFO [tienda.pedidos] Pedido 44930 creado
+2026-11-30 15:44:22,019 INFO [tienda.pedidos] Pedido 97987 creado
+2026-11-30 15:45:04,683 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:45:37,626 INFO [tienda.pedidos] Pedido 59654 creado
+2026-11-30 15:45:51,160 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:45:58,238 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:46:09,932 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:46:15,194 INFO [tienda.pedidos] Pedido 47034 creado
+2026-11-30 15:46:19,416 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:46:22,914 INFO [tienda.pedidos] Pedido 89274 creado
+2026-11-30 15:46:24,872 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:46:35,566 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:46:35,705 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:46:40,916 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:47:12,896 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:47:15,593 INFO [tienda.pedidos] Pedido 65537 creado
+2026-11-30 15:47:23,538 INFO [tienda.pedidos] Pedido 71796 creado
+2026-11-30 15:47:24,065 INFO [tienda.pedidos] Pedido 74206 creado
+2026-11-30 15:47:25,766 INFO [tienda.pedidos] Pedido 83696 creado
+2026-11-30 15:47:28,646 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:47:30,001 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:47:45,904 INFO [tienda.pedidos] Pedido 84875 creado
+2026-11-30 15:47:46,060 INFO [tienda.pedidos] Pedido 75211 creado
+2026-11-30 15:48:00,080 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:48:08,937 INFO [tienda.pedidos] Pedido 32136 creado
+2026-11-30 15:48:16,511 INFO [tienda.pedidos] Pedido 64646 creado
+2026-11-30 15:48:20,419 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:48:26,652 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:48:27,229 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:48:32,134 INFO [tienda.pedidos] Pedido 64802 creado
+2026-11-30 15:48:34,391 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:48:35,073 INFO [tienda.pedidos] Pedido 42603 creado
+2026-11-30 15:48:35,621 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:48:40,694 INFO [tienda.pedidos] Pedido 34906 creado
+2026-11-30 15:48:41,135 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:48:42,677 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:48:57,306 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:49:22,363 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:49:23,999 INFO [tienda.pedidos] Pedido 74350 creado
+2026-11-30 15:49:28,901 INFO [tienda.pedidos] Pedido 61120 creado
+2026-11-30 15:49:32,074 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:49:43,381 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:49:57,402 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:50:45,194 INFO [tienda.pedidos] Pedido 66260 creado
+2026-11-30 15:50:49,855 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:51:01,448 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:51:05,459 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:51:12,662 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:51:25,808 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:51:33,004 INFO [tienda.pedidos] Pedido 62388 creado
+2026-11-30 15:51:37,596 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:51:38,398 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:51:42,627 INFO [tienda.pedidos] Pedido 17262 creado
+2026-11-30 15:52:02,687 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:52:03,013 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:52:08,755 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:52:09,565 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:52:11,764 INFO [tienda.pedidos] Pedido 53902 creado
+2026-11-30 15:52:13,528 INFO [tienda.pedidos] Pedido 23771 creado
+2026-11-30 15:52:28,008 INFO [tienda.pedidos] Pedido 88584 creado
+2026-11-30 15:52:42,010 INFO [tienda.pedidos] Pedido 50009 creado
+2026-11-30 15:52:47,560 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:52:54,254 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:53:20,679 INFO [tienda.pedidos] Pedido 32254 creado
+2026-11-30 15:53:26,575 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:53:28,905 INFO [tienda.pedidos] Pedido 82331 creado
+2026-11-30 15:53:29,205 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:53:30,050 INFO [tienda.pedidos] Pedido 15714 creado
+2026-11-30 15:53:33,795 INFO [tienda.pedidos] Pedido 19531 creado
+2026-11-30 15:53:35,966 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:53:43,138 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:53:46,573 INFO [tienda.pedidos] Pedido 21214 creado
+2026-11-30 15:53:56,608 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:54:02,906 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:54:22,298 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:54:23,214 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:54:33,695 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:54:35,240 INFO [tienda.pedidos] Pedido 78787 creado
+2026-11-30 15:54:59,432 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:55:10,671 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:55:21,470 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:55:22,146 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:55:22,156 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:55:24,116 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:55:33,339 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:55:34,383 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:55:43,266 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:56:05,110 INFO [tienda.pedidos] Pedido 92512 creado
+2026-11-30 15:56:11,752 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:56:37,473 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:56:43,363 INFO [tienda.pedidos] Pedido 20259 creado
+2026-11-30 15:56:44,325 INFO [tienda.pedidos] Pedido 74631 creado
+2026-11-30 15:56:54,921 INFO [tienda.pedidos] Pedido 50021 creado
+2026-11-30 15:56:56,967 INFO [tienda.pedidos] Pedido 46879 creado
+2026-11-30 15:56:58,151 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:56:59,283 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:57:03,067 INFO [tienda.pedidos] Pedido 77818 creado
+2026-11-30 15:57:04,637 INFO [tienda.pedidos] Pedido 15830 creado
+2026-11-30 15:57:09,811 INFO [tienda.pedidos] Pedido 25004 creado
+2026-11-30 15:57:12,304 INFO [tienda.pedidos] Pedido 49049 creado
+2026-11-30 15:57:16,293 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:57:26,498 INFO [tienda.pedidos] Pedido 17973 creado
+2026-11-30 15:57:27,160 INFO [tienda.pedidos] Pedido 87111 creado
+2026-11-30 15:57:32,071 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:57:51,705 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:57:58,779 INFO [tienda.pedidos] Pedido 25493 creado
+2026-11-30 15:58:11,664 WARNING [tienda.auth] Contraseña incorrecta
+2026-11-30 15:58:13,323 INFO [tienda.pedidos] Pedido 84657 creado
+2026-11-30 15:58:16,464 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:58:23,666 INFO [tienda.auth] Inicio de sesión correcto
+2026-11-30 15:58:28,958 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:58:45,318 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 15:58:54,993 INFO [tienda.pedidos] Pedido 94181 creado
+2026-11-30 15:59:03,407 INFO [tienda.pedidos] Pedido 58448 creado
+2026-11-30 15:59:05,618 INFO [tienda.pedidos] Pedido 16868 creado
+2026-11-30 15:59:17,149 DEBUG [tienda.cache] Caché de productos renovada
+2026-11-30 15:59:41,388 INFO [tienda.pedidos] Pedido 55465 creado
+2026-11-30 15:59:49,931 INFO [tienda.pedidos] Pedido 85801 creado
+2026-11-30 15:59:50,263 WARNING [tienda.inventario] Existencias bajas para el producto 142
+2026-11-30 16:00:00,710 INFO [tienda.auth] Inicio de sesión correcto
