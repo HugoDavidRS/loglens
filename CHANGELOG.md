@@ -2,6 +2,18 @@
 
 Todas las versiones siguen [Semantic Versioning](https://semver.org/lang/es/).
 
+## [1.0.0] - 2026-12-04
+
+### Cambiado
+- `--json`: latencias redondeadas a 3 decimales y tops como objetos `{key, count}`.
+- La terminal ya no colorea números y palabras sueltas en los mensajes.
+
+### Agregado
+- README completo con capturas, guía de comandos y explicación del detector de picos.
+- Flujo de release: construye el paquete, verifica que la etiqueta coincida con la
+  versión, lo adjunta al release de GitHub y opcionalmente lo publica en PyPI con
+  Trusted Publishing.
+
 ## [0.4.0] - 2026-12-04
 
 ### Agregado
