@@ -13,10 +13,11 @@ import typer
 from rich.console import Console
 
 from . import __version__
+from .anomaly import SIGNALS, build_buckets, detect, parse_bucket
 from .filters import Filters
 from .models import Record
 from .parsers import FORMATS, ParseStats, read_records
-from .render import render_summary, render_top
+from .render import render_spikes, render_summary, render_top
 from .stats import summarize
 from .timeparse import parse_moment
 from .top import GROUP_KEYS, METRICS, top_groups
@@ -318,3 +319,57 @@ def filter_(
                 typer.echo(json.dumps(data, ensure_ascii=False))
         if limit is not None and shown >= limit:
             break
+
+
+@app.command()
+def spikes(
+    file: FileArg,
+    signal: Annotated[
+        str, typer.Option("--signal", help=f"Qué vigilar: {', '.join(SIGNALS)} (p95).")
+    ] = "errors",
+    bucket: Annotated[
+        str, typer.Option("--bucket", "-b", help="Intervalo: 30s, 1m, 5m, 1h.")
+    ] = "1m",
+    threshold: Annotated[
+        float, typer.Option("--threshold", "-t", min=0.5, help="Sensibilidad (z robusto).")
+    ] = 4.0,
+    baseline: Annotated[
+        int, typer.Option(min=3, help="Intervalos anteriores que forman la línea base.")
+    ] = 30,
+    min_value: Annotated[
+        float, typer.Option(min=0, help="Valor mínimo para considerar un pico.")
+    ] = 3,
+    fail_on_spike: Annotated[
+        bool, typer.Option("--fail", help="Termina con código 1 si hay incidentes (cron/CI).")
+    ] = False,
+    as_json: Annotated[bool, typer.Option("--json", help="Salida en JSON.")] = False,
+    fmt: FormatOpt = "auto",
+    mapping: MapOpt = None,
+    since: SinceOpt = None,
+    until: UntilOpt = None,
+    status: StatusOpt = None,
+    level: LevelOpt = None,
+    path: PathOpt = None,
+    ip: IpOpt = None,
+    method: MethodOpt = None,
+    grep: GrepOpt = None,
+    ignore_case: IgnoreCaseOpt = False,
+) -> None:
+    """Detecta picos de errores, tráfico o latencia y los agrupa en incidentes."""
+    try:
+        step = parse_bucket(bucket)
+    except ValueError as exc:
+        raise fail(str(exc)) from None
+    filters = build_filters(since, until, status, level, path, ip, method, grep, ignore_case)
+    _, records, _ = load(file, fmt, mapping, filters)
+    series = build_buckets(records, step)
+    try:
+        incidents = detect(series, signal, threshold, baseline, min_value=min_value)
+    except ValueError as exc:
+        raise fail(str(exc)) from None
+    if as_json:
+        typer.echo(json.dumps([i.to_dict() for i in incidents], ensure_ascii=False, indent=2))
+    else:
+        render_spikes(console, series, incidents, signal, bucket)
+    if fail_on_spike and incidents:
+        raise typer.Exit(1)

@@ -2,6 +2,16 @@
 
 Todas las versiones siguen [Semantic Versioning](https://semver.org/lang/es/).
 
+## [0.3.0] - 2026-12-04
+
+### Agregado
+- Comando `loglens spikes`: detecta picos de errores, peticiones o latencia p95
+  por intervalo (`--bucket 30s|1m|5m|1h`) y los agrupa en incidentes con inicio,
+  fin, pico, valor normal, puntuación z y causa probable (rutas o mensajes).
+- Línea base robusta (mediana + MAD sobre los 30 intervalos anteriores, sin contar
+  los ya marcados) con escala mínima de Poisson para conteos y 25 % para latencia.
+- `--fail` termina con código 1 si hay incidentes, para usarlo en cron o CI.
+
 ## [0.2.0] - 2026-12-04
 
 ### Agregado
