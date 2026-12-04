@@ -45,3 +45,49 @@ def test_archivo_inexistente() -> None:
 def test_mapeo_mal_escrito(write) -> None:  # type: ignore[no-untyped-def]
     result = runner.invoke(app, ["summary", write("a.csv", "a\n1\n"), "-m", "timestamp"])
     assert result.exit_code != 0
+
+
+def test_summary_con_filtros(examples) -> None:  # type: ignore[no-untyped-def]
+    result = runner.invoke(
+        app, ["summary", str(examples / "access.log"), "--json", "-s", "5xx", "-p", "/api/*"]
+    )
+    data = json.loads(result.output)
+    assert data["total"] == data["errors"] == 214
+
+
+def test_top_json(examples) -> None:  # type: ignore[no-untyped-def]
+    result = runner.invoke(
+        app, ["top", str(examples / "access.log"), "--sort", "p95", "--min-count", "50", "--json"]
+    )
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.output)[0]["key"] == "/api/checkout"
+
+
+def test_top_tabla_y_sin_resultados(examples) -> None:  # type: ignore[no-untyped-def]
+    ok = runner.invoke(app, ["top", str(examples / "app.log"), "-b", "logger"])
+    assert "tienda.pedidos" in ok.output
+    empty = runner.invoke(app, ["top", str(examples / "app.log"), "-s", "5xx"])
+    assert "Ningún registro" in empty.output
+
+
+def test_top_metrica_invalida(examples) -> None:  # type: ignore[no-untyped-def]
+    assert runner.invoke(app, ["top", str(examples / "app.log"), "--sort", "x"]).exit_code == 2
+
+
+def test_filter_raw_count_json_csv(examples) -> None:  # type: ignore[no-untyped-def]
+    log = str(examples / "app.log")
+    raw = runner.invoke(app, ["filter", log, "-l", "error", "-n", "2"])
+    assert raw.output.count("ERROR") == 2
+    count = runner.invoke(app, ["filter", log, "-g", "timeout", "-i", "-c"])
+    assert int(count.output) > 0
+    as_json = runner.invoke(app, ["filter", log, "-l", "warning", "-o", "json", "-n", "1"])
+    assert json.loads(as_json.output)["level"] in ("WARNING", "ERROR")
+    as_csv = runner.invoke(app, ["filter", log, "-l", "error", "-o", "csv", "-n", "1"])
+    assert as_csv.output.splitlines()[0].startswith("timestamp,level")
+
+
+def test_filter_errores_de_uso(examples) -> None:  # type: ignore[no-untyped-def]
+    log = str(examples / "app.log")
+    assert runner.invoke(app, ["filter", log, "-o", "xml"]).exit_code == 2
+    assert runner.invoke(app, ["filter", log, "--since", "ayer"]).exit_code == 2
+    assert runner.invoke(app, ["filter", log, "-s", "9xx"]).exit_code == 2

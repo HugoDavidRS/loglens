@@ -12,8 +12,19 @@ from rich.text import Text
 
 from .parsers import ParseStats
 from .stats import Summary
+from .top import Group as TopGroup
 
 BLOCKS = " ▁▂▃▄▅▆▇█"
+LABELS = {
+    "path": "Ruta",
+    "ip": "IP",
+    "status": "Estado",
+    "method": "Método",
+    "level": "Nivel",
+    "minute": "Minuto",
+    "hour": "Hora",
+    "logger": "Logger",
+}
 
 
 def human_bytes(size: float) -> str:
@@ -155,3 +166,43 @@ def render_summary(
     for i in range(0, len(tables), 2):
         grid.add_row(*tables[i : i + 2])
     console.print(grid)
+
+
+def _ms(value: float | None) -> str:
+    return "-" if value is None else f"{value:,.0f}"
+
+
+def render_top(console: Console, groups: list[TopGroup], by: str, metric: str) -> None:
+    if not groups:
+        console.print("[yellow]Ningún registro coincide.[/]")
+        return
+    table = Table(
+        title=f"Top {len(groups)} por {LABELS.get(by, by).lower()} · orden: {metric}",
+        box=box.ROUNDED,
+        title_justify="left",
+        title_style="bold",
+        header_style="bold cyan",
+    )
+    table.add_column("#", justify="right", style="dim")
+    table.add_column(LABELS.get(by, by), overflow="fold")
+    table.add_column("Total", justify="right")
+    table.add_column("Errores", justify="right")
+    table.add_column("% error", justify="right")
+    has_latency = any(g.latencies for g in groups)
+    if has_latency:
+        for name in ("p50", "p95", "p99"):
+            table.add_column(f"{name} ms", justify="right")
+    for i, g in enumerate(groups, start=1):
+        rate = g.error_rate * 100
+        style = "red" if rate >= 5 else "yellow" if rate >= 1 else ""
+        row = [
+            str(i),
+            g.key,
+            f"{g.count:,}",
+            f"{g.errors:,}",
+            f"[{style}]{rate:.1f}[/]" if style else f"{rate:.1f}",
+        ]
+        if has_latency:
+            row += [_ms(g.latency(50)), _ms(g.latency(95)), _ms(g.latency(99))]
+        table.add_row(*row)
+    console.print(table)
